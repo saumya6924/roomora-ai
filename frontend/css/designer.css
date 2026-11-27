@@ -246,7 +246,7 @@ img {
         "Manrope",
         sans-serif;
 
-    font-size: 21px;
+    font-size: 26px;
 
     font-weight: 800;
 
@@ -262,7 +262,7 @@ img {
         "Manrope",
         sans-serif;
 
-    font-size: 17px;
+    font-size: 21px;
 
     font-weight: 800;
 
@@ -279,7 +279,7 @@ img {
     color:
         #85856f;
 
-    font-size: 8px;
+    font-size: 12px;
 
     letter-spacing: 1.5px;
 
@@ -337,7 +337,7 @@ img {
     align-items: center;
     justify-content: center;
 
-    font-size: 11px;
+    font-size: 15px;
 
     font-weight: 800;
 
@@ -351,7 +351,7 @@ img {
     color:
         #565940;
 
-    font-size: 11px;
+    font-size: 15px;
 
 }
 
@@ -361,7 +361,7 @@ img {
     color:
         #888773;
 
-    font-size: 9px;
+    font-size: 13px;
 
 }
 
@@ -406,7 +406,7 @@ img {
 
     text-align: left;
 
-    font-size: 11px;
+    font-size: 15px;
 
     transition:
         all .25s ease;
@@ -448,7 +448,7 @@ img {
 
     text-align: center;
 
-    font-size: 14px;
+    font-size: 18px;
 
 }
 
@@ -476,7 +476,7 @@ img {
 
     justify-content: center;
 
-    font-size: 8px;
+    font-size: 12px;
 
 }
 
@@ -598,7 +598,7 @@ img {
 
     width: 100%;
 
-    font-size: 10px;
+    font-size: 14px;
 
     color:
         var(--text);
@@ -711,7 +711,7 @@ img {
     border-radius:
         30px;
 
-    font-size: 9px;
+    font-size: 13px;
 
     font-weight: 700;
 
@@ -764,7 +764,7 @@ img {
 
     font-weight: 800;
 
-    font-size: 10px;
+    font-size: 14px;
 
 }
 
@@ -776,7 +776,7 @@ img {
     color:
         var(--text);
 
-    font-size: 10px;
+    font-size: 14px;
 
 }
 
@@ -786,7 +786,7 @@ img {
     color:
         var(--muted);
 
-    font-size: 8px;
+    font-size: 12px;
 
 }
 
@@ -807,7 +807,7 @@ img {
     color:
         var(--olive-dark);
 
-    font-size: 21px;
+    font-size: 26px;
 
 }
 
@@ -863,7 +863,7 @@ img {
         2px;
 
     font-size:
-        8px;
+        12px;
 
     font-weight:
         800;
@@ -878,7 +878,7 @@ img {
         sans-serif;
 
     font-size:
-        29px;
+        36px;
 
     letter-spacing:
         -.8px;
@@ -901,7 +901,7 @@ img {
         #8c8a79;
 
     font-size:
-        11px;
+        15px;
 
     margin-top:
         5px;
@@ -934,7 +934,7 @@ img {
         pointer;
 
     font-size:
-        10px;
+        14px;
 
     font-weight:
         700;
@@ -981,7 +981,7 @@ img {
         pointer;
 
     font-size:
-        10px;
+        14px;
 
     font-weight:
         700;
@@ -1015,7 +1015,7 @@ img {
         pointer;
 
     font-size:
-        9px;
+        13px;
 
     font-weight:
         700;
@@ -1112,7 +1112,7 @@ img {
         center;
 
     font-size:
-        17px;
+        21px;
 
 }
 
@@ -1126,7 +1126,7 @@ img {
         #92907f;
 
     font-size:
-        9px;
+        13px;
 
 }
 
@@ -1144,7 +1144,7 @@ img {
         sans-serif;
 
     font-size:
-        22px;
+        27.5px;
 
     margin:
         2px 0;
@@ -1158,7 +1158,7 @@ img {
         #92907f;
 
     font-size:
-        8px;
+        12px;
 
 }
 
@@ -1214,7 +1214,7 @@ img {
         var(--muted);
 
     font-size:
-        9px;
+        13px;
 
 }
 
@@ -1232,7 +1232,7 @@ img {
         sans-serif;
 
     font-size:
-        23px;
+        29px;
 
     margin-top:
         4px;
@@ -1288,7 +1288,7 @@ img {
         sans-serif;
 
     font-size:
-        14px;
+        18px;
 
     margin-top:
         5px;
@@ -1302,7 +1302,7 @@ img {
         #898775;
 
     font-size:
-        9px;
+        13px;
 
     margin-top:
         3px;
@@ -1382,7 +1382,7 @@ img {
         sans-serif;
 
     font-size:
-        14px;
+        18px;
 
 }
 
@@ -1393,7 +1393,7 @@ img {
         #999585;
 
     font-size:
-        9px;
+        13px;
 
     margin-top:
         3px;
@@ -1467,7 +1467,7 @@ img {
         center;
 
     font-size:
-        9px;
+        13px;
 
     font-weight:
         800;
@@ -1492,7 +1492,7 @@ img {
         #5a5c42;
 
     font-size:
-        10px;
+        14px;
 
 }
 
@@ -1506,7 +1506,7 @@ img {
         #777765;
 
     font-size:
-        9px;
+        13px;
 
     margin-top:
         2px;
@@ -1523,7 +1523,7 @@ img {
         #a09d8c;
 
     font-size:
-        8px;
+        12px;
 
     margin-top:
         3px;
@@ -1544,7 +1544,7 @@ img {
         800;
 
     font-size:
-        10px;
+        14px;
 
 }
 
@@ -1571,7 +1571,7 @@ img {
         pointer;
 
     font-size:
-        8px;
+        12px;
 
     font-weight:
         700;
@@ -1649,14 +1649,14 @@ img {
 
 .date-box strong {
     font-size:
-        16px;
+        20px;
 }
 
 
 .date-box span {
 
     font-size:
-        7px;
+        11px;
 
     color:
         #85885e;
@@ -1681,7 +1681,7 @@ img {
         #5c5e44;
 
     font-size:
-        10px;
+        14px;
 
 }
 
@@ -1695,7 +1695,7 @@ img {
         #999685;
 
     font-size:
-        8px;
+        12px;
 
     margin-top:
         3px;
@@ -1739,7 +1739,7 @@ img {
 .performance-list strong {
 
     font-size:
-        10px;
+        14px;
 
 }
 
@@ -1818,7 +1818,7 @@ img {
         #5d6046;
 
     font-size:
-        10px;
+        14px;
 
 }
 
@@ -1832,7 +1832,7 @@ img {
         #9b9988;
 
     font-size:
-        8px;
+        12px;
 
     margin-top:
         2px;
@@ -1860,7 +1860,7 @@ img {
         #858374;
 
     font-size:
-        10px;
+        14px;
 
     line-height:
         1.7;
@@ -1972,7 +1972,7 @@ img {
         800;
 
     font-size:
-        12px;
+        16px;
 
 }
 
@@ -1986,7 +1986,7 @@ img {
         #585b41;
 
     font-size:
-        13px;
+        17px;
 
 }
 
@@ -2000,7 +2000,7 @@ img {
         #919080;
 
     font-size:
-        9px;
+        13px;
 
     margin-top:
         3px;
@@ -2017,7 +2017,7 @@ img {
         #9d9a89;
 
     font-size:
-        9px;
+        13px;
 
     margin-top:
         3px;
@@ -2034,7 +2034,7 @@ img {
         30px;
 
     font-size:
-        8px;
+        12px;
 
     font-weight:
         700;
@@ -2101,7 +2101,7 @@ img {
         #9a9886;
 
     font-size:
-        8px;
+        12px;
 
     letter-spacing:
         1px;
@@ -2118,7 +2118,7 @@ img {
         #5e6046;
 
     font-size:
-        10px;
+        14px;
 
     margin-top:
         5px;
@@ -2146,7 +2146,7 @@ img {
         #7d8056;
 
     font-size:
-        8px;
+        12px;
 
     font-weight:
         800;
@@ -2163,7 +2163,7 @@ img {
         #858373;
 
     font-size:
-        10px;
+        14px;
 
     line-height:
         1.6;
@@ -2213,7 +2213,7 @@ img {
         pointer;
 
     font-size:
-        10px;
+        14px;
 
     font-weight:
         700;
@@ -2269,7 +2269,7 @@ th {
         .8px;
 
     font-size:
-        8px;
+        12px;
 
 }
 
@@ -2287,7 +2287,7 @@ td {
         #686a50;
 
     font-size:
-        10px;
+        14px;
 
 }
 
@@ -2319,7 +2319,7 @@ tbody tr:hover {
         pointer;
 
     font-size:
-        9px;
+        13px;
 
     color:
         #707450;
@@ -2402,7 +2402,7 @@ tbody tr:hover {
         center;
 
     font-size:
-        65px;
+        73px;
 
 }
 
@@ -2435,7 +2435,7 @@ tbody tr:hover {
         #85895f;
 
     font-size:
-        8px;
+        12px;
 
     font-weight:
         800;
@@ -2456,7 +2456,7 @@ tbody tr:hover {
         sans-serif;
 
     font-size:
-        13px;
+        17px;
 
     margin-top:
         5px;
@@ -2470,7 +2470,7 @@ tbody tr:hover {
         #999786;
 
     font-size:
-        9px;
+        13px;
 
     margin-top:
         4px;
@@ -2558,7 +2558,7 @@ tbody tr:hover {
         center;
 
     font-size:
-        20px;
+        25px;
 
     margin-bottom:
         18px;
@@ -2572,7 +2572,7 @@ tbody tr:hover {
         #85895f;
 
     font-size:
-        8px;
+        12px;
 
     font-weight:
         800;
@@ -2593,7 +2593,7 @@ tbody tr:hover {
         sans-serif;
 
     font-size:
-        14px;
+        18px;
 
     margin-top:
         5px;
@@ -2607,7 +2607,7 @@ tbody tr:hover {
         #929080;
 
     font-size:
-        9px;
+        13px;
 
     line-height:
         1.6;
@@ -2639,7 +2639,7 @@ tbody tr:hover {
         sans-serif;
 
     font-size:
-        19px;
+        24px;
 
 }
 
@@ -2650,7 +2650,7 @@ tbody tr:hover {
         #9a9886;
 
     font-size:
-        9px;
+        13px;
 
 }
 
@@ -2680,7 +2680,7 @@ tbody tr:hover {
         pointer;
 
     font-size:
-        9px;
+        13px;
 
     font-weight:
         700;
@@ -2697,7 +2697,7 @@ tbody tr:hover {
         #929080;
 
     font-size:
-        10px;
+        14px;
 
     margin:
         5px 0 15px;
@@ -2724,7 +2724,7 @@ tbody tr:hover {
         12px;
 
     font-size:
-        10px;
+        14px;
 
     color:
         #686a50;
@@ -2819,7 +2819,7 @@ tbody tr:hover {
         sans-serif;
 
     font-size:
-        48px;
+        56px;
 
 }
 
@@ -2844,7 +2844,7 @@ tbody tr:hover {
         #999786;
 
     font-size:
-        9px;
+        13px;
 
     margin-top:
         5px;
@@ -2887,7 +2887,7 @@ tbody tr:hover {
 .rating-bars small {
 
     font-size:
-        9px;
+        13px;
 
     color:
         #929080;
@@ -2983,7 +2983,7 @@ tbody tr:hover {
         #5c5e43;
 
     font-size:
-        11px;
+        15px;
 
 }
 
@@ -2997,7 +2997,7 @@ tbody tr:hover {
         #999786;
 
     font-size:
-        8px;
+        12px;
 
     margin-top:
         2px;
@@ -3011,7 +3011,7 @@ tbody tr:hover {
         #606348;
 
     font-size:
-        13px;
+        17px;
 
     margin-top:
         17px;
@@ -3025,7 +3025,7 @@ tbody tr:hover {
         #898776;
 
     font-size:
-        10px;
+        14px;
 
     line-height:
         1.6;
@@ -3057,7 +3057,7 @@ tbody tr:hover {
         #747750;
 
     font-size:
-        8px;
+        12px;
 
 }
 
@@ -3157,7 +3157,7 @@ tbody tr:hover {
         #5c6045;
 
     font-size:
-        11px;
+        15px;
 
 }
 
@@ -3168,7 +3168,7 @@ tbody tr:hover {
         #898776;
 
     font-size:
-        9px;
+        13px;
 
     margin-top:
         4px;
@@ -3182,7 +3182,7 @@ tbody tr:hover {
         #a09d8b;
 
     font-size:
-        8px;
+        12px;
 
     display:
         block;
@@ -3266,7 +3266,7 @@ tbody tr:hover {
         center;
 
     font-size:
-        20px;
+        25px;
 
     font-weight:
         800;
@@ -3284,7 +3284,7 @@ tbody tr:hover {
         sans-serif;
 
     font-size:
-        20px;
+        25px;
 
 }
 
@@ -3298,7 +3298,7 @@ tbody tr:hover {
         #8d8c7a;
 
     font-size:
-        10px;
+        14px;
 
     margin-top:
         4px;
@@ -3315,7 +3315,7 @@ tbody tr:hover {
         #9c9988;
 
     font-size:
-        9px;
+        13px;
 
     margin-top:
         4px;
@@ -3361,7 +3361,7 @@ tbody tr:hover {
         #979584;
 
     font-size:
-        9px;
+        13px;
 
 }
 
@@ -3372,7 +3372,7 @@ tbody tr:hover {
         #66694c;
 
     font-size:
-        10px;
+        14px;
 
 }
 
@@ -3415,7 +3415,7 @@ tbody tr:hover {
         center;
 
     font-size:
-        23px;
+        29px;
 
     font-weight:
         800;
@@ -3429,7 +3429,7 @@ tbody tr:hover {
         #5d6045;
 
     font-size:
-        14px;
+        18px;
 
 }
 
@@ -3440,7 +3440,7 @@ tbody tr:hover {
         #8f8d7c;
 
     font-size:
-        9px;
+        13px;
 
     line-height:
         1.6;
@@ -3460,7 +3460,7 @@ tbody tr:hover {
         #738255;
 
     font-size:
-        8px;
+        12px;
 
     margin-top:
         10px;
@@ -3503,7 +3503,7 @@ tbody tr:hover {
         sans-serif;
 
     font-size:
-        15px;
+        19px;
 
 }
 
@@ -3553,7 +3553,7 @@ tbody tr:hover {
         #686a50;
 
     font-size:
-        10px;
+        14px;
 
     font-weight:
         700;
@@ -3588,7 +3588,7 @@ tbody tr:hover {
         #66684c;
 
     font-size:
-        10px;
+        14px;
 
     resize:
         vertical;
@@ -3670,7 +3670,7 @@ tbody tr:hover {
         #626549;
 
     font-size:
-        11px;
+        15px;
 
 }
 
@@ -3684,7 +3684,7 @@ tbody tr:hover {
         #999786;
 
     font-size:
-        8px;
+        12px;
 
     margin-top:
         3px;
@@ -3808,7 +3808,7 @@ tbody tr:hover {
         #918f7e;
 
     font-size:
-        10px;
+        14px;
 
     line-height:
         1.6;
@@ -3841,7 +3841,7 @@ tbody tr:hover {
         pointer;
 
     font-size:
-        10px;
+        14px;
 
     font-weight:
         700;
@@ -3880,7 +3880,7 @@ tbody tr:hover {
         14px;
 
     font-size:
-        10px;
+        14px;
 
     z-index:
         5000;
@@ -4225,7 +4225,7 @@ tbody tr:hover {
     .heading h1 {
 
         font-size:
-            25px;
+            31px;
 
     }
 

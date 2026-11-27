@@ -61,7 +61,7 @@ export function initials(name) {
 
 export function emptyState(icon, message) {
   return html`<div style="text-align:center;padding:30px 10px;color:#929080">
-    <div style="font-size:35px">${icon}</div>
+    <div style="font-size:43px">${icon}</div>
     <p>${message}</p>
   </div>`;
 }

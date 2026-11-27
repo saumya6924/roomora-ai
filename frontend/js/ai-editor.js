@@ -54,20 +54,20 @@
     /* ------------------------------------------------------------ styles + HTML */
     var css = "\
     #rai-fab{position:fixed;right:20px;bottom:24px;z-index:9998;border:none;cursor:pointer;border-radius:999px;\
-      padding:14px 20px;font-size:15px;font-weight:600;color:#fff;background:var(--olive-dark,#70764e);\
+      padding:14px 20px;font-size:19px;font-weight:600;color:#fff;background:var(--olive-dark,#70764e);\
       box-shadow:0 8px 24px rgba(0,0,0,.25);}\
     #rai-panel{position:fixed;right:20px;bottom:90px;z-index:9999;width:380px;max-width:calc(100vw - 24px);\
       max-height:78vh;display:none;flex-direction:column;background:var(--surface-white,#fffdf8);\
       border:1px solid var(--border,#ddd7c8);border-radius:20px;box-shadow:0 20px 50px rgba(0,0,0,.3);\
-      overflow:hidden;color:var(--text-dark,#3f4232);font-size:14px;}\
+      overflow:hidden;color:var(--text-dark,#3f4232);font-size:18px;}\
     #rai-panel.open{display:flex;}\
     #rai-head{background:var(--olive-deep,#5d6342);color:#fff;padding:12px 14px;display:flex;\
       align-items:center;justify-content:space-between;gap:8px;}\
-    #rai-head strong{font-size:15px;}\
-    #rai-head select,#rai-head button{border:none;border-radius:8px;padding:5px 8px;font-size:12px;cursor:pointer;}\
+    #rai-head strong{font-size:19px;}\
+    #rai-head select,#rai-head button{border:none;border-radius:8px;padding:5px 8px;font-size:16px;cursor:pointer;}\
     #rai-reqs{padding:8px 12px;border-bottom:1px solid var(--border-light,#ebe6da);display:flex;flex-wrap:wrap;\
       gap:6px;background:var(--background-light,#f5f1e8);min-height:34px;}\
-    .rai-chip{background:var(--sage-light,#dedfc5);border-radius:999px;padding:3px 10px;font-size:12px;}\
+    .rai-chip{background:var(--sage-light,#dedfc5);border-radius:999px;padding:3px 10px;font-size:16px;}\
     .rai-chip b{font-weight:600;}\
     #rai-log{flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:8px;min-height:140px;}\
     .rai-msg{max-width:88%;padding:8px 12px;border-radius:14px;line-height:1.4;white-space:pre-wrap;}\
@@ -75,11 +75,11 @@
     .rai-ai{align-self:flex-start;background:var(--sage-soft,#e9e8d6);}\
     #rai-try{padding:0 12px 8px;display:flex;flex-wrap:wrap;gap:6px;}\
     #rai-try button{border:1px dashed var(--olive,#8c9165);background:transparent;border-radius:999px;\
-      padding:4px 10px;font-size:12px;cursor:pointer;color:inherit;}\
+      padding:4px 10px;font-size:16px;cursor:pointer;color:inherit;}\
     #rai-bar{display:flex;gap:6px;padding:10px;border-top:1px solid var(--border-light,#ebe6da);}\
-    #rai-input{flex:1;border:1px solid var(--border,#ddd7c8);border-radius:12px;padding:9px 12px;font-size:14px;\
+    #rai-input{flex:1;border:1px solid var(--border,#ddd7c8);border-radius:12px;padding:9px 12px;font-size:18px;\
       background:#fff;color:inherit;min-width:0;}\
-    #rai-bar button{border:none;border-radius:12px;padding:0 12px;font-size:17px;cursor:pointer;\
+    #rai-bar button{border:none;border-radius:12px;padding:0 12px;font-size:21px;cursor:pointer;\
       background:var(--olive-dark,#70764e);color:#fff;}\
     #rai-mic.on{background:#b85c52;animation:rai-pulse 1s infinite;}\
     #rai-undo{background:var(--brown,#927b62)!important;}\

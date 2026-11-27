@@ -205,7 +205,7 @@ function renderCart() {
             <strong>${item.name}</strong>
             <p class="muted">${formatINR(item.price)}</p>
           </div>
-          <button data-action="remove-from-cart" data-index="${index}" style="border:none;background:none;cursor:pointer;font-size:18px;">🗑️</button>
+          <button data-action="remove-from-cart" data-index="${index}" style="border:none;background:none;cursor:pointer;font-size:22.5px;">🗑️</button>
         </div>
       `,
     )}`,
@@ -509,7 +509,7 @@ async function loadSavedDesigns() {
       mount(
         box,
         html`<div style="text-align:center;padding:40px 10px;">
-          <div style="font-size:40px">❤️</div>
+          <div style="font-size:48px">❤️</div>
           <p class="muted">No saved designs yet.</p>
         </div>`,
       );
@@ -525,7 +525,7 @@ async function loadSavedDesigns() {
               <strong>${d.title}</strong>
               <span>${d.space_type} · ${formatDate(d.created_at)}</span>
             </div>
-            <p class="muted" style="font-size:10px">${d.prompt.slice(0, 140)}${d.prompt.length > 140 ? "…" : ""}</p>
+            <p class="muted" style="font-size:14px">${d.prompt.slice(0, 140)}${d.prompt.length > 140 ? "…" : ""}</p>
             <div class="history-line" style="border-top:none;padding-bottom:0">
               <button class="mini-button" data-action="use-design" data-id="${d.id}">Open</button>
               <button class="mini-button danger" data-action="delete-design" data-id="${d.id}">Delete</button>
@@ -694,10 +694,10 @@ async function generateDesign() {
     mount(
       resultBox(),
       html`<div>
-        <div style="font-size:60px;margin-bottom:15px;">✨</div>
+        <div style="font-size:68px;margin-bottom:15px;">✨</div>
         <h2>Your design brief</h2>
         <p style="margin-top:8px;font-style:italic;">"${prompt}"</p>
-        <p style="margin-top:16px;font-size:12px;opacity:.85">Upload a photo of your room in Step 01 to see Roomora AI redesign it.</p>
+        <p style="margin-top:16px;font-size:16px;opacity:.85">Upload a photo of your room in Step 01 to see Roomora AI redesign it.</p>
       </div>`,
     );
     return;

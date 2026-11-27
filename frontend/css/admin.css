@@ -173,7 +173,7 @@ img {
     justify-content: center;
 
     font-family: "Manrope", sans-serif;
-    font-size: 19px;
+    font-size: 24px;
     font-weight: 800;
 
     box-shadow:
@@ -183,7 +183,7 @@ img {
 .sidebar-brand h2 {
     font-family: "Manrope", sans-serif;
 
-    font-size: 17px;
+    font-size: 21px;
 
     line-height: 1.1;
 
@@ -199,7 +199,7 @@ img {
 
     color: var(--olive-dark);
 
-    font-size: 7px;
+    font-size: 11px;
 
     font-weight: 800;
 
@@ -247,7 +247,7 @@ img {
     width: 43px;
     height: 43px;
 
-    font-size: 11px;
+    font-size: 15px;
 }
 
 .admin-profile strong {
@@ -255,7 +255,7 @@ img {
 
     color: var(--text-dark);
 
-    font-size: 10px;
+    font-size: 14px;
 }
 
 .admin-profile small {
@@ -265,7 +265,7 @@ img {
 
     color: var(--muted);
 
-    font-size: 7px;
+    font-size: 11px;
 }
 
 
@@ -302,7 +302,7 @@ img {
 
     text-align: left;
 
-    font-size: 9px;
+    font-size: 13px;
     font-weight: 600;
 
     transition: .25s ease;
@@ -313,7 +313,7 @@ img {
 
     text-align: center;
 
-    font-size: 14px;
+    font-size: 18px;
 }
 
 .sidebar-link:hover {
@@ -356,7 +356,7 @@ img {
 
     color: white;
 
-    font-size: 7px;
+    font-size: 11px;
     font-weight: 800;
 }
 
@@ -494,7 +494,7 @@ img {
 }
 
 .topbar-search span {
-    font-size: 12px;
+    font-size: 16px;
 
     opacity: .65;
 }
@@ -510,7 +510,7 @@ img {
 
     color: var(--text);
 
-    font-size: 9px;
+    font-size: 13px;
 }
 
 .topbar-search input::placeholder {
@@ -543,7 +543,7 @@ img {
 
     color: var(--olive-dark);
 
-    font-size: 13px;
+    font-size: 17px;
 }
 
 .top-icon:hover {
@@ -585,7 +585,7 @@ img {
 
     border-radius: 11px;
 
-    font-size: 8px;
+    font-size: 12px;
 }
 
 .top-admin-name strong {
@@ -593,7 +593,7 @@ img {
 
     color: var(--text-dark);
 
-    font-size: 9px;
+    font-size: 13px;
 }
 
 .top-admin-name small {
@@ -601,7 +601,7 @@ img {
 
     color: var(--muted);
 
-    font-size: 7px;
+    font-size: 11px;
 
     margin-top: 2px;
 }
@@ -641,7 +641,7 @@ img {
 
     color: var(--olive);
 
-    font-size: 7px;
+    font-size: 11px;
 
     font-weight: 800;
 
@@ -655,7 +655,7 @@ img {
 
     font-family: "Manrope", sans-serif;
 
-    font-size: 29px;
+    font-size: 36px;
 
     line-height: 1.1;
 
@@ -667,7 +667,7 @@ img {
 
     color: var(--muted);
 
-    font-size: 9px;
+    font-size: 13px;
 }
 
 
@@ -686,7 +686,7 @@ img {
 
     border-radius: 12px;
 
-    font-size: 9px;
+    font-size: 13px;
 
     font-weight: 700;
 
@@ -763,7 +763,7 @@ img {
 
     color: var(--olive-dark);
 
-    font-size: 15px;
+    font-size: 19px;
 }
 
 .users-icon {
@@ -817,7 +817,7 @@ img {
 
     color: var(--muted);
 
-    font-size: 8px;
+    font-size: 12px;
 }
 
 .stat-card h2 {
@@ -827,7 +827,7 @@ img {
 
     font-family: "Manrope", sans-serif;
 
-    font-size: 21px;
+    font-size: 26px;
 
     letter-spacing: -.5px;
 }
@@ -837,7 +837,7 @@ img {
 
     margin-top: 4px;
 
-    font-size: 7px;
+    font-size: 11px;
 }
 
 .positive {
@@ -883,7 +883,7 @@ img {
 .mini-stat span {
     color: var(--muted);
 
-    font-size: 8px;
+    font-size: 12px;
 }
 
 .mini-stat strong {
@@ -895,7 +895,7 @@ img {
 
     font-family: "Manrope", sans-serif;
 
-    font-size: 21px;
+    font-size: 26px;
 }
 
 .green-text {
@@ -965,13 +965,13 @@ img {
 
     font-family: "Manrope", sans-serif;
 
-    font-size: 13px;
+    font-size: 17px;
 }
 
 .card-heading p {
     color: var(--muted);
 
-    font-size: 8px;
+    font-size: 12px;
 
     margin-top: 3px;
 }
@@ -983,7 +983,7 @@ img {
 
     color: var(--olive-dark);
 
-    font-size: 8px;
+    font-size: 12px;
 
     font-weight: 700;
 
@@ -1020,7 +1020,7 @@ th {
 
     color: var(--muted);
 
-    font-size: 7px;
+    font-size: 11px;
 
     font-weight: 700;
 
@@ -1036,7 +1036,7 @@ td {
 
     color: #666957;
 
-    font-size: 8px;
+    font-size: 12px;
 
     border-bottom: 1px solid var(--border-light);
 
@@ -1088,7 +1088,7 @@ tbody tr:last-child td {
     align-items: center;
     justify-content: center;
 
-    font-size: 7px;
+    font-size: 11px;
 
     font-weight: 800;
 }
@@ -1096,7 +1096,7 @@ tbody tr:last-child td {
 .table-user strong {
     color: var(--text-dark);
 
-    font-size: 8px;
+    font-size: 12px;
 }
 
 
@@ -1124,13 +1124,13 @@ tbody tr:last-child td {
 
     background: #e7e2d3;
 
-    font-size: 16px;
+    font-size: 20px;
 }
 
 .product-table strong {
     color: var(--text-dark);
 
-    font-size: 8px;
+    font-size: 12px;
 }
 
 
@@ -1155,7 +1155,7 @@ tbody tr:last-child td {
 .status {
     padding: 5px 9px;
 
-    font-size: 6.5px;
+    font-size: 10.5px;
 }
 
 .status.active,
@@ -1195,7 +1195,7 @@ tbody tr:last-child td {
 .type {
     padding: 4px 8px;
 
-    font-size: 6px;
+    font-size: 10px;
 }
 
 .type.furniture {
@@ -1217,7 +1217,7 @@ tbody tr:last-child td {
 
     color: var(--green);
 
-    font-size: 6px;
+    font-size: 10px;
 }
 
 
@@ -1236,7 +1236,7 @@ tbody tr:last-child td {
 
     border-radius: 9px;
 
-    font-size: 7px;
+    font-size: 11px;
 
     font-weight: 700;
 
@@ -1322,7 +1322,7 @@ tbody tr:last-child td {
 
     background: var(--sage);
 
-    font-size: 14px;
+    font-size: 18px;
 }
 
 .quick-actions strong {
@@ -1330,7 +1330,7 @@ tbody tr:last-child td {
 
     color: var(--text-dark);
 
-    font-size: 8px;
+    font-size: 12px;
 }
 
 .quick-actions small {
@@ -1340,7 +1340,7 @@ tbody tr:last-child td {
 
     color: var(--muted);
 
-    font-size: 7px;
+    font-size: 11px;
 }
 
 
@@ -1383,7 +1383,7 @@ tbody tr:last-child td {
     align-items: center;
     justify-content: center;
 
-    font-size: 13px;
+    font-size: 17px;
 }
 
 .activity-item strong {
@@ -1391,7 +1391,7 @@ tbody tr:last-child td {
 
     color: var(--text-dark);
 
-    font-size: 8px;
+    font-size: 12px;
 }
 
 .activity-item small {
@@ -1401,7 +1401,7 @@ tbody tr:last-child td {
 
     color: var(--muted);
 
-    font-size: 7px;
+    font-size: 11px;
 }
 
 
@@ -1416,7 +1416,7 @@ tbody tr:last-child td {
 
     color: var(--green);
 
-    font-size: 6px;
+    font-size: 10px;
 
     white-space: nowrap;
 }
@@ -1444,11 +1444,11 @@ tbody tr:last-child td {
 .system-status span {
     color: var(--muted);
 
-    font-size: 8px;
+    font-size: 12px;
 }
 
 .system-status strong {
-    font-size: 7px;
+    font-size: 11px;
 }
 
 .online {
@@ -1492,7 +1492,7 @@ tbody tr:last-child td {
 
     color: var(--muted);
 
-    font-size: 11px;
+    font-size: 15px;
 }
 
 .search-box:focus-within {
@@ -1513,7 +1513,7 @@ tbody tr:last-child td {
 
     color: var(--text);
 
-    font-size: 8px;
+    font-size: 12px;
 }
 
 .filter-bar select {
@@ -1531,7 +1531,7 @@ tbody tr:last-child td {
 
     color: var(--text);
 
-    font-size: 8px;
+    font-size: 12px;
 
     outline: none;
 }
@@ -1604,7 +1604,7 @@ tbody tr:last-child td {
 
     font-family: "Manrope", sans-serif;
 
-    font-size: 11px;
+    font-size: 15px;
 
     font-weight: 800;
 }
@@ -1614,13 +1614,13 @@ tbody tr:last-child td {
 
     font-family: "Manrope", sans-serif;
 
-    font-size: 12px;
+    font-size: 16px;
 }
 
 .designer-admin-card p {
     color: var(--muted);
 
-    font-size: 7px;
+    font-size: 11px;
 
     margin: 3px 0 7px;
 }
@@ -1644,7 +1644,7 @@ tbody tr:last-child td {
 
     color: var(--muted);
 
-    font-size: 6px;
+    font-size: 10px;
 }
 
 .designer-details strong {
@@ -1654,7 +1654,7 @@ tbody tr:last-child td {
 
     color: var(--text-dark);
 
-    font-size: 9px;
+    font-size: 13px;
 }
 
 .designer-actions {
@@ -1717,7 +1717,7 @@ tbody tr:last-child td {
 .request-header small {
     color: var(--muted);
 
-    font-size: 7px;
+    font-size: 11px;
 }
 
 .request-user {
@@ -1731,13 +1731,13 @@ tbody tr:last-child td {
 .request-user strong {
     color: var(--text-dark);
 
-    font-size: 9px;
+    font-size: 13px;
 }
 
 .request-user p {
     color: var(--muted);
 
-    font-size: 7px;
+    font-size: 11px;
 
     margin-top: 2px;
 }
@@ -1759,7 +1759,7 @@ tbody tr:last-child td {
 
     color: var(--muted);
 
-    font-size: 7px;
+    font-size: 11px;
 }
 
 .request-designer strong {
@@ -1771,7 +1771,7 @@ tbody tr:last-child td {
 
     font-family: "Manrope", sans-serif;
 
-    font-size: 10px;
+    font-size: 14px;
 }
 
 .request-details {
@@ -1797,7 +1797,7 @@ tbody tr:last-child td {
 
     color: var(--muted);
 
-    font-size: 6px;
+    font-size: 10px;
 }
 
 .request-details strong {
@@ -1807,7 +1807,7 @@ tbody tr:last-child td {
 
     color: var(--text-dark);
 
-    font-size: 8px;
+    font-size: 12px;
 }
 
 .request-actions {
@@ -1828,7 +1828,7 @@ tbody tr:last-child td {
 
     border-radius: 11px;
 
-    font-size: 8px;
+    font-size: 12px;
 
     font-weight: 700;
 }
@@ -1888,7 +1888,7 @@ tbody tr:last-child td {
 
     font-family: "Manrope", sans-serif;
 
-    font-size: 13px;
+    font-size: 17px;
 
     margin-bottom: 15px;
 }
@@ -1916,7 +1916,7 @@ tbody tr:last-child td {
 
     color: var(--text-dark);
 
-    font-size: 8px;
+    font-size: 12px;
 }
 
 .setting-row small {
@@ -1924,7 +1924,7 @@ tbody tr:last-child td {
 
     color: var(--muted);
 
-    font-size: 6px;
+    font-size: 10px;
 
     margin-top: 3px;
 }
@@ -1945,7 +1945,7 @@ tbody tr:last-child td {
 
     color: var(--text);
 
-    font-size: 8px;
+    font-size: 12px;
 
     font-weight: 700;
 }
@@ -1965,7 +1965,7 @@ tbody tr:last-child td {
 
     color: var(--text);
 
-    font-size: 8px;
+    font-size: 12px;
 
     outline: none;
 }
@@ -2058,7 +2058,7 @@ tbody tr:last-child td {
 
     font-family: "Manrope", sans-serif;
 
-    font-size: 18px;
+    font-size: 22.5px;
 }
 
 .close-modal {
@@ -2101,7 +2101,7 @@ tbody tr:last-child td {
 
     color: var(--text-dark);
 
-    font-size: 8px;
+    font-size: 12px;
 
     animation: toastIn .3s ease;
 }
@@ -2248,7 +2248,7 @@ tbody tr:last-child td {
     }
 
     .page-heading h1 {
-        font-size: 25px;
+        font-size: 31px;
     }
 
     .primary-admin-button {
@@ -2395,7 +2395,7 @@ textarea:focus-visible {
 
     font-family: "Manrope", sans-serif !important;
 
-    font-size: 23px !important;
+    font-size: 29px !important;
     font-weight: 800 !important;
 
     line-height: 1 !important;
@@ -2411,7 +2411,7 @@ textarea:focus-visible {
 
     font-family: "Manrope", sans-serif !important;
 
-    font-size: 17px !important;
+    font-size: 21px !important;
 
     color: #4e513d !important;
 }
@@ -2424,7 +2424,7 @@ textarea:focus-visible {
 
     font-family: "DM Sans", sans-serif !important;
 
-    font-size: 8px !important;
+    font-size: 12px !important;
 
     font-weight: 700 !important;
 
@@ -2470,7 +2470,7 @@ textarea:focus-visible {
 
     font-family: "Manrope", sans-serif !important;
 
-    font-size: 13px !important;
+    font-size: 17px !important;
 
     font-weight: 800 !important;
 }
@@ -2481,7 +2481,7 @@ textarea:focus-visible {
 
     font-family: "Manrope", sans-serif !important;
 
-    font-size: 12px !important;
+    font-size: 16px !important;
 
     color: #4e513d !important;
 }
@@ -2492,7 +2492,7 @@ textarea:focus-visible {
 
     margin-top: 3px !important;
 
-    font-size: 8px !important;
+    font-size: 12px !important;
 
     color: #918f7e !important;
 }
@@ -2536,7 +2536,7 @@ textarea:focus-visible {
 
     font-family: "DM Sans", sans-serif !important;
 
-    font-size: 10px !important;
+    font-size: 14px !important;
 
     font-weight: 600 !important;
 
@@ -2553,7 +2553,7 @@ textarea:focus-visible {
 
     text-align: center;
 
-    font-size: 14px;
+    font-size: 18px;
 }
 
 
@@ -2626,7 +2626,7 @@ textarea:focus-visible {
 
     font-family: "Manrope", sans-serif !important;
 
-    font-size: 38px !important;
+    font-size: 46px !important;
 
     line-height: 1.05 !important;
 
@@ -2641,7 +2641,7 @@ textarea:focus-visible {
 
     font-family: "DM Sans", sans-serif !important;
 
-    font-size: 12px !important;
+    font-size: 16px !important;
 
     color: #918f7e !important;
 }
@@ -2654,7 +2654,7 @@ textarea:focus-visible {
 
     font-family: "DM Sans", sans-serif !important;
 
-    font-size: 8px !important;
+    font-size: 12px !important;
 
     font-weight: 800 !important;
 
@@ -2681,7 +2681,7 @@ textarea:focus-visible {
 
     font-family: "DM Sans", sans-serif !important;
 
-    font-size: 10px !important;
+    font-size: 14px !important;
 
     font-weight: 700 !important;
 
@@ -2726,7 +2726,7 @@ textarea:focus-visible {
 
     font-family: "Manrope", sans-serif !important;
 
-    font-size: 20px !important;
+    font-size: 25px !important;
 
     font-weight: 800 !important;
 
@@ -2739,7 +2739,7 @@ textarea:focus-visible {
 
     font-family: "DM Sans", sans-serif !important;
 
-    font-size: 11px !important;
+    font-size: 15px !important;
 
     color: #918f7e !important;
 }
@@ -2833,7 +2833,7 @@ textarea:focus-visible {
 
     color: #918f7e;
 
-    font-size: 9px;
+    font-size: 13px;
 }
 
 
@@ -2895,7 +2895,7 @@ textarea:focus-visible {
 
     font-family: "Manrope", sans-serif;
 
-    font-size: 24px;
+    font-size: 30px;
 
     color: #4e513d;
 }
@@ -2906,7 +2906,7 @@ textarea:focus-visible {
 
     margin-top: 3px;
 
-    font-size: 9px;
+    font-size: 13px;
 
     color: #918f7e;
 }
@@ -2930,7 +2930,7 @@ textarea:focus-visible {
 
     gap: 8px !important;
 
-    font-size: 10px !important;
+    font-size: 14px !important;
 
     color: #777963 !important;
 }
@@ -2978,7 +2978,7 @@ textarea:focus-visible {
 
 
 .settings-admin-grid .admin-card h3 {
-    font-size: 20px !important;
+    font-size: 25px !important;
 
     padding-bottom: 18px !important;
 
@@ -3025,7 +3025,7 @@ textarea:focus-visible {
 
     font-family: "Manrope", sans-serif !important;
 
-    font-size: 13px !important;
+    font-size: 17px !important;
 
     font-weight: 700 !important;
 
@@ -3038,7 +3038,7 @@ textarea:focus-visible {
 
     font-family: "DM Sans", sans-serif !important;
 
-    font-size: 10px !important;
+    font-size: 14px !important;
 
     line-height: 1.45 !important;
 
@@ -3149,7 +3149,7 @@ textarea:focus-visible {
 
     font-family: "DM Sans", sans-serif;
 
-    font-size: 10px;
+    font-size: 14px;
 
     color: #4e513d;
 }
@@ -3203,7 +3203,7 @@ textarea:focus-visible {
 @media (max-width: 600px) {
 
     .page-heading h1 {
-        font-size: 30px !important;
+        font-size: 37.5px !important;
     }
 
     .admin-card {
